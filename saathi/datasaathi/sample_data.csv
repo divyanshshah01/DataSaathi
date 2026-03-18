@@ -1,0 +1,31 @@
+Date,Product Name,Units Sold,Revenue,Category
+2026-03-01,Rice,120,6000,Grocery
+2026-03-01,Dal,80,4800,Grocery
+2026-03-01,Oil,60,5400,Grocery
+2026-03-01,Soap,150,3000,Personal Care
+2026-03-01,Biscuits,200,4000,Snacks
+2026-03-02,Rice,110,5500,Grocery
+2026-03-02,Sugar,90,3600,Grocery
+2026-03-02,Tea,70,4200,Grocery
+2026-03-02,Atta,100,4000,Grocery
+2026-03-02,Salt,130,1300,Grocery
+2026-03-03,Soap,140,2800,Personal Care
+2026-03-03,Shampoo,50,3500,Personal Care
+2026-03-03,Biscuits,180,3600,Snacks
+2026-03-03,Rice,100,5000,Grocery
+2026-03-03,Dal,75,4500,Grocery
+2026-03-04,Oil,55,4950,Grocery
+2026-03-04,Sugar,85,3400,Grocery
+2026-03-04,Tea,65,3900,Grocery
+2026-03-04,Atta,95,3800,Grocery
+2026-03-04,Soap,160,3200,Personal Care
+2026-03-05,Rice,130,6500,Grocery
+2026-03-05,Dal,90,5400,Grocery
+2026-03-05,Biscuits,210,4200,Snacks
+2026-03-05,Shampoo,45,3150,Personal Care
+2026-03-05,Salt,120,1200,Grocery
+2026-03-06,Oil,70,6300,Grocery
+2026-03-06,Sugar,95,3800,Grocery
+2026-03-06,Tea,80,4800,Grocery
+2026-03-06,Atta,105,4200,Grocery
+2026-03-06,Rice,140,7000,Grocery
